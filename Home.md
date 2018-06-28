@@ -4,6 +4,8 @@
 
 The Minecraft Development Kit (MDK) is a software that installs vanilla server clients, server proxies, forge, mcp, and mcpe server clients:
 
+**Note:** The MDK currently supports 1.8.9
+
 Vanilla server clients include:
 <ul>
     <li>Bukkit: https://bukkit.org/</li>
