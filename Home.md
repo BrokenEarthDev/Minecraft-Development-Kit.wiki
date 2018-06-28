@@ -52,7 +52,7 @@ Execute the program
 
 **Step 5**
 
-Press on 'extract' and choose a folder in where it will be installed
+Click on 'extract' and choose a folder in where it will be installed
 
 **Step 6**
 
