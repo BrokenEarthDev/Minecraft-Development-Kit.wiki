@@ -1,5 +1,8 @@
 # The Minecraft-Development-Kit wiki
-                                                                                                                       
+
+--------------------------------------
+### Update: The MDK is now updated to version 2. For more information, click [here](https://github.com/BrokenEarthDev/Minecraft-Development-Kit/wiki/Change-Logs)       
+--------------------------------------                                                                                
 ## **What is Minecraft-Development-Kit**?
 
 The Minecraft Development Kit (MDK) is a software that installs vanilla server clients, server proxies, forge, mcp, and mcpe server clients:
@@ -30,6 +33,8 @@ MCP is developed by http://www.modcoderpack.com/
 
 MCPE server clients include
 
-<ul>
-    <li>Nukkit: https://nukkitx.com/</li>
-</ul>
+To report an issue, go to https://github.com/BrokenEarthDev/Minecraft-Development-Kit/issues
+
+## How can I install the MDK?
+
+For a tutorial regarding on how to install the MDK, go to https://github.com/BrokenEarthDev/Minecraft-Development-Kit/wiki/Instructions-to-install-the-mdk 
